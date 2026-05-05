@@ -14,85 +14,40 @@
     color: #3a2e2a;
   }
 
-  /* ---- TOPBAR ---- */
   header {
     background: #7a3e2e;
     color: white;
     text-align: center;
     padding: 14px 20px;
   }
+  header h1 { font-size: 1.5rem; letter-spacing: 1px; }
+  header p { font-size: 0.82rem; opacity: 0.7; margin-top: 2px; font-style: italic; }
 
-  header h1 {
-    font-size: 1.5rem;
-    letter-spacing: 1px;
-  }
-
-  header p {
-    font-size: 0.82rem;
-    opacity: 0.7;
-    margin-top: 2px;
-    font-style: italic;
-  }
-
-  /* ---- AD BANNER TOP ---- */
-  .ad-top {
-    background: #f0e0d6;
-    border-bottom: 1px solid #e0c8b8;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 90px;
-    color: #b07060;
-    font-size: 0.75rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-family: sans-serif;
-  }
-
-  /* ---- TRELsøjlet LAYOUT ---- */
   .page-layout {
     display: grid;
     grid-template-columns: 1fr minmax(0, 560px) 1fr;
-    gap: 0;
     max-width: 1400px;
     margin: 0 auto;
-    padding: 24px 16px;
+    padding: 24px 8px;
     align-items: start;
   }
 
-  /* ---- REKLAMESØJLER ---- */
-  .ad-sidebar {
-    padding: 8px;
+  .anim-sidebar {
     display: flex;
     flex-direction: column;
     gap: 16px;
+    padding: 8px;
     position: sticky;
     top: 24px;
   }
 
-  .ad-box {
-    background: #f0e0d6;
-    border: 1px dashed #c8a898;
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #b07060;
-    font-size: 0.7rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-family: sans-serif;
-    text-align: center;
-    padding: 12px;
+  .anim-sidebar canvas {
+    border-radius: 16px;
+    display: block;
+    width: 100%;
   }
 
-  .ad-box.tall { height: 250px; }
-  .ad-box.medium { height: 150px; }
-
-  /* ---- KONVERTER (midten) ---- */
-  .converter {
-    padding: 0 12px;
-  }
+  .converter { padding: 0 12px; }
 
   .card {
     background: #fff;
@@ -113,47 +68,23 @@
     font-weight: 600;
   }
 
-  .param-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 14px;
-  }
+  .param-row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
 
-  .param-label {
-    flex: 1;
-    font-size: 0.92rem;
-    color: #5a3e36;
-    line-height: 1.3;
-  }
+  .param-label { flex: 1; font-size: 0.92rem; color: #5a3e36; line-height: 1.3; }
+  .param-label span { display: block; font-size: 0.75rem; color: #9e7060; font-style: italic; }
 
-  .param-label span {
-    display: block;
-    font-size: 0.75rem;
-    color: #9e7060;
-    font-style: italic;
-  }
-
-  .param-controls {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
+  .param-controls { display: flex; align-items: center; gap: 8px; }
 
   input[type=range] {
     -webkit-appearance: none;
-    width: 120px;
-    height: 6px;
+    width: 120px; height: 6px;
     border-radius: 3px;
     background: #f0e0d6;
-    outline: none;
-    cursor: pointer;
+    outline: none; cursor: pointer;
   }
-
   input[type=range]::-webkit-slider-thumb {
     -webkit-appearance: none;
-    width: 20px;
-    height: 20px;
+    width: 20px; height: 20px;
     border-radius: 50%;
     background: #c05040;
     cursor: pointer;
@@ -181,56 +112,24 @@
     margin-bottom: 16px;
     box-shadow: 0 4px 18px rgba(120,60,40,0.25);
   }
-
   .result-card .card-title { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-
-  .result-main {
-    display: flex;
-    align-items: baseline;
-    gap: 6px;
-    margin-bottom: 6px;
-  }
-
-  .result-number {
-    font-size: 3rem;
-    font-weight: bold;
-    font-family: sans-serif;
-    line-height: 1;
-  }
-
+  .result-main { display: flex; align-items: baseline; gap: 6px; margin-bottom: 6px; }
+  .result-number { font-size: 3rem; font-weight: bold; font-family: sans-serif; line-height: 1; }
   .result-unit { font-size: 1.1rem; opacity: 0.85; }
+  .result-explanation { font-size: 0.83rem; opacity: 0.8; margin-top: 8px; line-height: 1.5; font-style: italic; }
 
-  .result-explanation {
-    font-size: 0.83rem;
-    opacity: 0.8;
-    margin-top: 8px;
-    line-height: 1.5;
-    font-style: italic;
-  }
-
-  .needle-options {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 14px;
-  }
-
+  .needle-options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
   .needle-btn {
     background: rgba(255,255,255,0.15);
     border: 1px solid rgba(255,255,255,0.35);
     border-radius: 20px;
     padding: 5px 14px;
-    color: white;
-    font-size: 0.82rem;
-    cursor: pointer;
-    font-family: sans-serif;
+    color: white; font-size: 0.82rem;
+    cursor: pointer; font-family: sans-serif;
   }
-
   .needle-btn.best {
     background: rgba(255,255,255,0.9);
-    color: #7a3e2e;
-    font-weight: 700;
-    border-color: white;
+    color: #7a3e2e; font-weight: 700; border-color: white;
   }
 
   .formula-card {
@@ -243,24 +142,7 @@
     border: 1px solid #ead8cc;
     font-family: sans-serif;
   }
-
   .formula-card b { color: #7a3e2e; }
-
-  /* ---- AD BANNER BOTTOM ---- */
-  .ad-bottom {
-    background: #f0e0d6;
-    border-top: 1px solid #e0c8b8;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 90px;
-    color: #b07060;
-    font-size: 0.75rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    font-family: sans-serif;
-    margin-top: 16px;
-  }
 
   footer {
     text-align: center;
@@ -271,12 +153,9 @@
     border-top: 1px solid #e8d0c4;
   }
 
-  /* ---- MOBIL ---- */
   @media (max-width: 900px) {
-    .page-layout {
-      grid-template-columns: 1fr;
-    }
-    .ad-sidebar { display: none; }
+    .page-layout { grid-template-columns: 1fr; }
+    .anim-sidebar { display: none; }
     .converter { padding: 0; }
   }
 </style>
@@ -288,39 +167,27 @@
   <p>Pindkonverter — find den rigtige strikkepind til dit garn</p>
 </header>
 
-<!-- BANNER TOP -->
-<div class="ad-top">Annonce — 728×90</div>
-
-<!-- TRE SØJLER -->
 <div class="page-layout">
 
-  <!-- VENSTRE REKLAME -->
-  <div class="ad-sidebar">
-    <div class="ad-box tall">Annonce<br>300×250</div>
-    <div class="ad-box medium">Annonce<br>300×150</div>
+  <!-- VENSTRE ANIMATIONER -->
+  <div class="anim-sidebar">
+    <canvas id="yarn-left" height="260"></canvas>
+    <canvas id="needles-left" height="170"></canvas>
   </div>
 
-  <!-- KONVERTER MIDT -->
+  <!-- KONVERTER -->
   <div class="converter">
-
-    <!-- Opskrift -->
     <div class="card">
       <div class="card-title">📋 Opskriften kræver</div>
       <div class="param-row">
-        <div class="param-label">
-          Garnets løbelængde
-          <span>meter pr. 50 gram</span>
-        </div>
+        <div class="param-label">Garnets løbelængde <span>meter pr. 50 gram</span></div>
         <div class="param-controls">
           <input type="range" id="orig_meters" min="100" max="500" step="10" value="250">
           <div class="value-display"><span id="orig_meters_val">250</span>m</div>
         </div>
       </div>
       <div class="param-row">
-        <div class="param-label">
-          Strikkepind
-          <span>anbefalet i opskriften</span>
-        </div>
+        <div class="param-label">Strikkepind <span>anbefalet i opskriften</span></div>
         <div class="param-controls">
           <input type="range" id="orig_needle" min="1.5" max="10" step="0.5" value="3">
           <div class="value-display"><span id="orig_needle_val">3,0</span>mm</div>
@@ -328,14 +195,10 @@
       </div>
     </div>
 
-    <!-- Mit garn -->
     <div class="card">
       <div class="card-title">🎀 Mit garn har</div>
       <div class="param-row">
-        <div class="param-label">
-          Løbelængde
-          <span>meter pr. 50 gram</span>
-        </div>
+        <div class="param-label">Løbelængde <span>meter pr. 50 gram</span></div>
         <div class="param-controls">
           <input type="range" id="my_meters" min="100" max="500" step="10" value="200">
           <div class="value-display"><span id="my_meters_val">200</span>m</div>
@@ -343,7 +206,6 @@
       </div>
     </div>
 
-    <!-- Resultat -->
     <div class="result-card">
       <div class="card-title">✨ Anbefalet strikkepind</div>
       <div class="result-main">
@@ -354,21 +216,16 @@
       <div class="needle-options" id="needle_options"></div>
     </div>
 
-    <!-- Forklaring -->
     <div class="card">
       <div class="card-title">🔢 Sådan beregnes det</div>
       <div class="formula-card" id="formula_box"></div>
     </div>
-
-    <!-- BANNER UNDER KONVERTER -->
-    <div class="ad-bottom">Annonce — 728×90</div>
-
   </div>
 
-  <!-- HØJRE REKLAME -->
-  <div class="ad-sidebar">
-    <div class="ad-box tall">Annonce<br>300×250</div>
-    <div class="ad-box medium">Annonce<br>300×150</div>
+  <!-- HØJRE ANIMATIONER -->
+  <div class="anim-sidebar">
+    <canvas id="yarn-right" height="260"></canvas>
+    <canvas id="stitch-right" height="170"></canvas>
   </div>
 
 </div>
@@ -376,69 +233,325 @@
 <footer>© Striktossen — Pindkonverter</footer>
 
 <script>
-  const NEEDLES = [1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 8, 9, 10];
+// =====================
+// KONVERTER
+// =====================
+const NEEDLES = [1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,8,9,10];
+function fmt(n) { return n.toFixed(1).replace('.',','); }
+function calcIdeal(o,n,m) { return n * Math.sqrt(o/m); }
+function findClosest(ideal) { return NEEDLES.reduce((a,b)=>Math.abs(b-ideal)<Math.abs(a-ideal)?b:a); }
 
-  function fmt(n) { return n.toFixed(1).replace('.', ','); }
-
-  function calcIdealNeedle(origMeters, origNeedle, myMeters) {
-    return origNeedle * Math.sqrt(origMeters / myMeters);
+function update() {
+  const o = parseFloat(document.getElementById('orig_meters').value);
+  const n = parseFloat(document.getElementById('orig_needle').value);
+  const m = parseFloat(document.getElementById('my_meters').value);
+  document.getElementById('orig_meters_val').textContent = o;
+  document.getElementById('orig_needle_val').textContent = fmt(n);
+  document.getElementById('my_meters_val').textContent = m;
+  const ideal = calcIdeal(o,n,m);
+  const closest = findClosest(ideal);
+  const nearby = [...NEEDLES].sort((a,b)=>Math.abs(a-ideal)-Math.abs(b-ideal)).slice(0,5);
+  document.getElementById('result_needle').textContent = fmt(closest);
+  const diff = m-o;
+  document.getElementById('result_explanation').textContent =
+    `Dit garn er ${Math.abs(diff)}m/${diff<0?'kortere':'længere'} pr. 50g → altså ${diff<0?'tykkere':'tyndere'}. ` +
+    `Den præcise beregning giver ${fmt(ideal)} mm — nærmeste standardpind er ${fmt(closest)} mm.`;
+  const cont = document.getElementById('needle_options');
+  cont.innerHTML = '';
+  for (const x of nearby) {
+    const btn = document.createElement('div');
+    btn.className = 'needle-btn'+(x===closest?' best':'');
+    const pct = ((x-ideal)/ideal*100).toFixed(0);
+    btn.textContent = `${fmt(x)} mm (${pct>=0?'+':''}${pct}%)`;
+    cont.appendChild(btn);
   }
+  const ratio=(o/m).toFixed(3), sqrtR=Math.sqrt(o/m).toFixed(3);
+  document.getElementById('formula_box').innerHTML =
+    `<b>Formel:</b> ny pind = opskriftens pind × √(opskriftens m/50g ÷ mit garns m/50g)<br><br>` +
+    `= ${fmt(n)} × √(${o} ÷ ${m})<br>= ${fmt(n)} × √${ratio}<br>= ${fmt(n)} × ${sqrtR}<br>` +
+    `= <b>${fmt(ideal)} mm</b> → nærmeste: <b>${fmt(closest)} mm</b><br><br>` +
+    `<i>Kvadratrods-formlen er en tommelfingerregel brugt i garnindustrien.</i>`;
+}
+document.querySelectorAll('input[type=range]').forEach(el=>el.addEventListener('input',update));
+update();
 
-  function findClosest(ideal) {
-    let best = NEEDLES[0], bestDist = Math.abs(ideal - best);
-    for (const n of NEEDLES) {
-      const d = Math.abs(ideal - n);
-      if (d < bestDist) { bestDist = d; best = n; }
+// =====================
+// ANIMATIONER
+// =====================
+const COLORS = ['#c05040','#7a3e2e','#d4916a','#4a6650','#e8c89a','#9a6858','#6a8870'];
+
+// --- Garnnøgle animation ---
+function initYarnBall(id, seed) {
+  const canvas = document.getElementById(id);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  function setSize() { canvas.width = canvas.offsetWidth; }
+  setSize();
+  window.addEventListener('resize', setSize);
+
+  // Randomize per canvas using seed offset
+  const baseColor = COLORS[seed % COLORS.length];
+  const lineColors = COLORS.slice(seed % 3, seed % 3 + 4);
+
+  // yarn threads
+  const threads = Array.from({length: 16}, (_, i) => ({
+    angle: (i / 16) * Math.PI * 2,
+    speed: (Math.random() - 0.5) * 0.025 + (seed%2===0?0.012:-0.012),
+    color: lineColors[i % lineColors.length],
+    width: 1.5 + Math.random() * 2,
+    arc: 1.4 + Math.random() * 1.2
+  }));
+
+  let t = 0;
+  function draw() {
+    const w = canvas.width, h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
+    const cx = w / 2, cy = h / 2;
+    const r = Math.min(w, h) * 0.38;
+
+    // Ball background
+    const grad = ctx.createRadialGradient(cx - r*0.25, cy - r*0.25, r*0.05, cx, cy, r);
+    grad.addColorStop(0, '#fff4ee');
+    grad.addColorStop(1, '#ecdcc8');
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI*2);
+    ctx.fillStyle = grad;
+    ctx.fill();
+
+    // Clip to ball
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI*2);
+    ctx.clip();
+
+    // Yarn threads
+    for (const th of threads) {
+      th.angle += th.speed;
+      const x1 = cx + Math.cos(th.angle) * r * 0.4;
+      const y1 = cy + Math.sin(th.angle) * r * 0.4;
+      const x2 = cx + Math.cos(th.angle + th.arc) * r;
+      const y2 = cy + Math.sin(th.angle + th.arc) * r;
+      const cpx = cx + Math.cos(th.angle + th.arc/2) * r * 1.2;
+      const cpy = cy + Math.sin(th.angle + th.arc/2) * r * 1.2;
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.quadraticCurveTo(cpx, cpy, x2, y2);
+      ctx.strokeStyle = th.color;
+      ctx.lineWidth = th.width;
+      ctx.globalAlpha = 0.6;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
     }
-    return best;
+    ctx.restore();
+
+    // Ball outline
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI*2);
+    ctx.strokeStyle = 'rgba(160,90,60,0.2)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    // Sheen
+    const sheen = ctx.createRadialGradient(cx-r*0.3, cy-r*0.35, 0, cx, cy, r);
+    sheen.addColorStop(0, 'rgba(255,255,255,0.4)');
+    sheen.addColorStop(0.5, 'rgba(255,255,255,0)');
+    sheen.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI*2);
+    ctx.fillStyle = sheen;
+    ctx.fill();
+
+    // Loose tail
+    const tailAngle = t * 0.015;
+    const tx1 = cx + r * Math.cos(tailAngle);
+    const ty1 = cy + r * Math.sin(tailAngle);
+    ctx.beginPath();
+    ctx.moveTo(tx1, ty1);
+    ctx.bezierCurveTo(
+      tx1 + 20, ty1 - 20,
+      tx1 + 40, ty1 + 15,
+      tx1 + 55, ty1 - 5
+    );
+    ctx.strokeStyle = lineColors[0];
+    ctx.lineWidth = 3;
+    ctx.globalAlpha = 0.7;
+    ctx.lineCap = 'round';
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+
+    t++;
+    requestAnimationFrame(draw);
   }
+  draw();
+}
 
-  function update() {
-    const origMeters = parseFloat(document.getElementById('orig_meters').value);
-    const origNeedle = parseFloat(document.getElementById('orig_needle').value);
-    const myMeters   = parseFloat(document.getElementById('my_meters').value);
+// --- Strikkepinde animation ---
+function initNeedles(id) {
+  const canvas = document.getElementById(id);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  function setSize() { canvas.width = canvas.offsetWidth; }
+  setSize();
+  window.addEventListener('resize', setSize);
 
-    document.getElementById('orig_meters_val').textContent = origMeters;
-    document.getElementById('orig_needle_val').textContent = fmt(origNeedle);
-    document.getElementById('my_meters_val').textContent = myMeters;
+  let t = 0;
+  function draw() {
+    const w = canvas.width, h = canvas.height;
+    ctx.clearRect(0,0,w,h);
 
-    const ideal   = calcIdealNeedle(origMeters, origNeedle, myMeters);
-    const closest = findClosest(ideal);
-    const nearby  = [...NEEDLES].sort((a,b) => Math.abs(a-ideal)-Math.abs(b-ideal)).slice(0,5);
+    // Background
+    ctx.fillStyle = '#fff9f4';
+    ctx.beginPath();
+    ctx.roundRect(0,0,w,h,16);
+    ctx.fill();
 
-    document.getElementById('result_needle').textContent = fmt(closest);
+    const cx = w/2, cy = h/2;
+    const len = Math.min(w*0.85, h*1.4);
+    const sway = Math.sin(t * 0.03) * 0.18;
 
-    const diff = myMeters - origMeters;
-    const direction = diff < 0 ? 'kortere' : 'længere';
-    const thicker   = diff < 0 ? 'tykkere' : 'tyndere';
-    document.getElementById('result_explanation').textContent =
-      `Dit garn er ${Math.abs(diff)}m/${direction} pr. 50g → altså ${thicker}. ` +
-      `Den præcise beregning giver ${fmt(ideal)} mm — nærmeste standardpind er ${fmt(closest)} mm.`;
+    // Draw two needles
+    for (let i = 0; i < 2; i++) {
+      const dir = i === 0 ? 1 : -1;
+      const angle = sway * dir + (i === 0 ? -0.15 : 0.15);
+      const cos = Math.cos(angle), sin = Math.sin(angle);
+      const x1 = cx - cos*(len/2), y1 = cy - sin*(len/2);
+      const x2 = cx + cos*(len/2), y2 = cy + sin*(len/2);
 
-    const container = document.getElementById('needle_options');
-    container.innerHTML = '';
-    for (const n of nearby) {
-      const btn = document.createElement('div');
-      btn.className = 'needle-btn' + (n === closest ? ' best' : '');
-      const pct = ((n - ideal) / ideal * 100).toFixed(0);
-      btn.textContent = `${fmt(n)} mm (${pct >= 0 ? '+' : ''}${pct}%)`;
-      container.appendChild(btn);
+      // Shaft
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.strokeStyle = '#8a6040';
+      ctx.lineWidth = 8;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Wooden texture stripe
+      ctx.beginPath();
+      ctx.moveTo(x1 + sin*1, y1 - cos*1);
+      ctx.lineTo(x2 + sin*1, y2 - cos*1);
+      ctx.strokeStyle = 'rgba(255,220,180,0.3)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Tip
+      ctx.beginPath();
+      ctx.arc(x2, y2, 6, 0, Math.PI*2);
+      ctx.fillStyle = '#c05040';
+      ctx.fill();
+
+      // End cap
+      ctx.beginPath();
+      ctx.arc(x1, y1, 9, 0, Math.PI*2);
+      ctx.fillStyle = '#4a6650';
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(x1, y1, 5, 0, Math.PI*2);
+      ctx.fillStyle = '#6a8870';
+      ctx.fill();
     }
 
-    const ratio     = (origMeters / myMeters).toFixed(3);
-    const sqrtRatio = Math.sqrt(origMeters / myMeters).toFixed(3);
-    document.getElementById('formula_box').innerHTML = `
-      <b>Formel:</b> ny pind = opskriftens pind × √(opskriftens m/50g ÷ mit garns m/50g)<br><br>
-      = ${fmt(origNeedle)} × √(${origMeters} ÷ ${myMeters})<br>
-      = ${fmt(origNeedle)} × √${ratio}<br>
-      = ${fmt(origNeedle)} × ${sqrtRatio}<br>
-      = <b>${fmt(ideal)} mm</b> → nærmeste: <b>${fmt(closest)} mm</b><br><br>
-      <i>Kvadratrods-formlen er en tommelfingerregel brugt i garnindustrien.</i>
-    `;
-  }
+    // Masker på pindene
+    const loopN = 7;
+    for (let i = 0; i < loopN; i++) {
+      const frac = (i + 0.5) / loopN;
+      const lx = cx + (frac - 0.5) * len * 0.75;
+      const bounce = Math.sin(t * 0.05 + i * 1.1) * 5;
+      ctx.beginPath();
+      ctx.ellipse(lx, cy + bounce, 8, 11, 0, 0, Math.PI*2);
+      ctx.strokeStyle = COLORS[i % COLORS.length];
+      ctx.lineWidth = 2.5;
+      ctx.globalAlpha = 0.8;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+    }
 
-  document.querySelectorAll('input[type=range]').forEach(el => el.addEventListener('input', update));
-  update();
+    t++;
+    requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+// --- Voksende strikkemønster ---
+function initStitch(id) {
+  const canvas = document.getElementById(id);
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  function setSize() { canvas.width = canvas.offsetWidth; }
+  setSize();
+  window.addEventListener('resize', setSize);
+
+  let t = 0;
+  const cols = 8, rows = 5;
+
+  function draw() {
+    const w = canvas.width, h = canvas.height;
+    ctx.clearRect(0,0,w,h);
+
+    ctx.fillStyle = '#fff9f4';
+    ctx.beginPath();
+    ctx.roundRect(0,0,w,h,16);
+    ctx.fill();
+
+    const cw = w / cols, ch = h / rows;
+    const total = cols * rows;
+
+    for (let row = 0; row < rows; row++) {
+      for (let col = 0; col < cols; col++) {
+        const idx = row * cols + col;
+        const delay = idx * 5;
+        const prog = Math.min(1, Math.max(0, (t - delay) / 18));
+        if (prog <= 0) continue;
+
+        const x = col * cw + cw/2;
+        const y = row * ch + ch/2;
+        const color = COLORS[(row*3 + col*2) % COLORS.length];
+        const pulse = 1 + Math.sin(t*0.06 + idx*0.5) * 0.06;
+
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.scale(prog * pulse, prog * pulse);
+        ctx.globalAlpha = 0.75 * prog;
+
+        // V-stitch
+        ctx.beginPath();
+        ctx.moveTo(-cw*0.28, -ch*0.22);
+        ctx.lineTo(0, ch*0.22);
+        ctx.lineTo(cw*0.28, -ch*0.22);
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 2.5;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.stroke();
+
+        // Small loop at top of stitch
+        ctx.beginPath();
+        ctx.arc(-cw*0.28, -ch*0.22, 2.5, 0, Math.PI*2);
+        ctx.fillStyle = color;
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(cw*0.28, -ch*0.22, 2.5, 0, Math.PI*2);
+        ctx.fill();
+
+        ctx.restore();
+        ctx.globalAlpha = 1;
+      }
+    }
+
+    if (t > total * 5 + 80) t = 0;
+    t++;
+    requestAnimationFrame(draw);
+  }
+  draw();
+}
+
+window.addEventListener('load', () => {
+  initYarnBall('yarn-left', 0);
+  initYarnBall('yarn-right', 3);
+  initNeedles('needles-left');
+  initStitch('stitch-right');
+});
 </script>
 </body>
 </html>
